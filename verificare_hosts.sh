@@ -17,3 +17,4 @@ do
     fi
     verifica_ip "$nume" "$ip" "8.8.8.8"
 done
+echo "Modificare reazilata de Bobe Teodor-Mihai"
